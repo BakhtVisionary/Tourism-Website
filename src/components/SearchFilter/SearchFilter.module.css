@@ -1,0 +1,82 @@
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  background: var(--color-fog);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex: 1 1 240px;
+  border-bottom: 1px solid var(--color-line);
+  padding-bottom: 4px;
+}
+
+.icon {
+  color: var(--color-ochre-dark);
+  font-size: var(--fs-md);
+}
+
+.searchBox input {
+  border: none;
+  background: none;
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  width: 100%;
+  outline: none;
+  color: var(--color-charcoal);
+}
+
+.selects {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.selectGroup {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-moss);
+  gap: 2px;
+}
+
+.selectGroup select {
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  color: var(--color-charcoal);
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--color-line);
+  padding: 2px 0;
+}
+
+.count {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--color-ink);
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .selects {
+    justify-content: space-between;
+  }
+  .count {
+    margin-left: 0;
+  }
+}
